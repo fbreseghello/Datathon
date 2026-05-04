@@ -1,0 +1,14 @@
+model_name: datathon-baseline
+target_col: target
+test_size: 0.2
+random_state: 42
+owner: grupo-XX
+risk_level: medium
+training_data_version: synthetic-dev-v1
+business_metrics:
+  primary: reduce_manual_review_time
+  secondary: improve_answer_quality
+baseline:
+  type: logistic_regression
+  params:
+    max_iter: 500

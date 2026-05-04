@@ -1,0 +1,22 @@
+[
+  {"query": "Qual e o objetivo do Datathon?", "expected_answer": "Resolver um problema real com maturidade MLOps/LLMOps.", "contexts": ["Guia Datathon Fase 5"]},
+  {"query": "Quais metricas operacionais devem ser monitoradas?", "expected_answer": "Latencia, throughput e erros.", "contexts": ["Observabilidade"]},
+  {"query": "Qual ferramenta pode detectar drift?", "expected_answer": "Evidently, PSI ou metricas equivalentes.", "contexts": ["Drift detection"]},
+  {"query": "O que o Model Registry precisa guardar?", "expected_answer": "Versao, metricas, tags, dados de treino, owner e lineage.", "contexts": ["Governanca"]},
+  {"query": "Qual padrao de cache deve ser evitado?", "expected_answer": "Full-flush destrutivo.", "contexts": ["Feature store"]},
+  {"query": "Qual cobertura minima de testes foi sugerida?", "expected_answer": "60% como minimo pratico.", "contexts": ["Testes"]},
+  {"query": "Quais documentos de governanca sao esperados?", "expected_answer": "Model Card, System Card, LGPD, OWASP e Red Team.", "contexts": ["Documentacao"]},
+  {"query": "Quantas tools o agente deve ter?", "expected_answer": "Pelo menos 3 tools relevantes.", "contexts": ["Agente ReAct"]},
+  {"query": "O que compoe a avaliacao RAGAS?", "expected_answer": "Faithfulness, answer relevancy, context precision e context recall.", "contexts": ["RAGAS"]},
+  {"query": "Qual o papel do LLM-as-judge?", "expected_answer": "Avaliar respostas por criterios tecnicos e de negocio.", "contexts": ["Avaliacao"]},
+  {"query": "Qual pipeline de CI e esperado?", "expected_answer": "Lint, testes, build e deploy/staging.", "contexts": ["CI/CD"]},
+  {"query": "Por que usar DVC?", "expected_answer": "Versionar dados e tornar o pipeline reprodutivel.", "contexts": ["Data management"]},
+  {"query": "Qual risco de notebook compartilhado?", "expected_answer": "SPOF e blast radius alto.", "contexts": ["Arquitetura"]},
+  {"query": "Como promover challenger?", "expected_answer": "Comparar contra champion e exigir ganho minimo antes de aprovacao.", "contexts": ["Retraining"]},
+  {"query": "Que tipo de guardrail bloqueia prompt injection?", "expected_answer": "Validacao de input por padroes suspeitos e limites de tamanho.", "contexts": ["Seguranca"]},
+  {"query": "O que fazer com PII no output?", "expected_answer": "Detectar e anonimizar antes de retornar.", "contexts": ["LGPD"]},
+  {"query": "Quais ameacas OWASP mapear?", "expected_answer": "Prompt injection, data leakage, insecure output, excessive agency e supply chain.", "contexts": ["OWASP"]},
+  {"query": "Qual formato do Demo Day?", "expected_answer": "Pitch de 10 minutos com problema, abordagem, demo, resultados e impacto.", "contexts": ["Demo"]},
+  {"query": "O que significa Nivel 2 MLOps?", "expected_answer": "Tracking padronizado, registry, CI/CD, monitoramento e dados versionados.", "contexts": ["Maturidade"]},
+  {"query": "Qual criterio tem maior peso?", "expected_answer": "Criterios de negocio da empresa, com 30%.", "contexts": ["Rubrica"]}
+]

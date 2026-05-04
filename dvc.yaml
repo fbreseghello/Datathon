@@ -1,0 +1,17 @@
+stages:
+  prepare:
+    cmd: python -m src.features.feature_engineering --input data/raw/input.csv --output data/processed/features.csv
+    deps:
+      - data/raw/input.csv
+      - src/features/feature_engineering.py
+    outs:
+      - data/processed/features.csv
+  train:
+    cmd: python -m src.models.train --config configs/model_config.yaml
+    deps:
+      - data/processed/features.csv
+      - src/models/train.py
+      - configs/model_config.yaml
+    metrics:
+      - reports/metrics.json:
+          cache: false

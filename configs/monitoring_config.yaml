@@ -1,0 +1,6 @@
+drift:
+  psi_warning: 0.1
+  psi_retrain: 0.2
+  min_samples: 50
+api:
+  latency_buckets: [0.05, 0.1, 0.25, 0.5, 1.0, 2.5, 5.0]
